@@ -1,0 +1,57 @@
+:root{--red:#a60013;--gold:#ffdf91;--cream:#fff7e8}
+*{box-sizing:border-box}html{min-height:100%;background:#760008}
+body{margin:0;min-height:100svh;color:#fff8e9;font-family:"Estedad",Tahoma,sans-serif;overflow-x:hidden;cursor:url("assets/cursor.cur"),auto;background:linear-gradient(180deg,rgba(38,0,4,.12),rgba(38,0,4,.38)),url("assets/پس زمینه.png") center center/cover fixed no-repeat}
+button,input{font:inherit}button{cursor:url("assets/cursor.cur"),pointer}
+.ambient{position:fixed;inset:0;pointer-events:none;background:radial-gradient(ellipse at 50% 38%,transparent 10%,rgba(28,0,3,.24) 100%);z-index:0}
+.top{display:none}
+.brand{width:54px;height:54px;filter:drop-shadow(0 5px 12px #310008);animation:float 4s ease-in-out infinite}
+.music{width:46px;height:46px;border:1px solid #ffffff55;border-radius:50%;color:#fff;background:#5a000a88;backdrop-filter:blur(10px);font-size:24px;box-shadow:0 8px 25px #28000655;transition:.25s}
+.music:hover{transform:scale(1.1);background:#d3132a}
+.music-dot{display:inline-block;width:7px;height:7px;background:#ffd58c;border-radius:50%;margin-left:5px;vertical-align:middle}
+main{position:relative;z-index:1;min-height:100svh;display:flex;align-items:center;justify-content:center;padding:clamp(24px,5vh,64px) 18px; margin-inline:auto}
+.intro{width:min(540px,100%);text-align:center;padding:36px 26px 32px;border:1px solid #ffffff32;border-radius:30px;background:linear-gradient(145deg,#65000c9c,#3500089c);box-shadow:0 25px 80px #21000670,inset 0 1px #ffffff2c;backdrop-filter:blur(12px);animation:rise .8s both}
+.mini-icon{display:none}
+h1{font-size:clamp(32px,7vw,54px);margin:8px 0 0;font-weight:900;text-shadow:0 5px 24px #20000688;letter-spacing:-1px}
+h1 span{display:inline-block;animation:wiggle 3s ease-in-out infinite}
+.sub{margin:5px 0 25px;color:#ffe4b7;font-size:16px}
+.search-wrap{height:64px;display:flex;align-items:center;padding:6px 7px 6px 9px;border-radius:19px;background:#fff9ef;box-shadow:0 9px 30px #21000655;transition:.25s}
+.search-wrap:focus-within{box-shadow:0 0 0 4px #ffdf9160,0 12px 35px #21000666;transform:translateY(-2px)}
+.search-wrap input{flex:1;min-width:0;border:0;outline:0;background:transparent;color:#51000a;padding:0 15px;font-size:16px;text-align:right}
+.search-wrap input::placeholder{color:#9b7474}
+.search-wrap button{border:0;width:49px;height:49px;border-radius:14px;background:#a80018;display:grid;place-items:center;box-shadow:0 4px 12px #8a001b55;transition:.2s}
+.search-wrap button:hover{transform:rotate(-8deg) scale(1.06);background:#d20b28}
+.search-wrap button img{width:34px;height:34px;object-fit:contain}
+.hint{height:22px;margin-top:12px;font-size:13px;color:#ffdfab}
+.result{width:min(590px,100%);text-align:center;animation:rise .7s both}.result-card{padding:22px 20px 24px;border:1px solid #ffffff42;border-radius:30px;background:linear-gradient(145deg,#65000cbb,#350008c9);box-shadow:0 25px 80px #21000685,inset 0 1px #ffffff35;backdrop-filter:blur(14px)}
+.portrait-stage{position:relative;width:min( min(76vw,440px), calc(100vw - 46px));aspect-ratio:1;margin:0 auto;border-radius:24px;overflow:hidden;filter:drop-shadow(0 18px 30px #2600069c);animation:portraitIn .8s cubic-bezier(.2,.8,.2,1) both}
+.frame{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;z-index:2;pointer-events:none}
+.student-photo{position:absolute;z-index:1;left:27.51%;top:25.28%;width:51.44%;height:49.44%;object-fit:cover;object-position:center;border-radius:0}
+.student-name{font-size:clamp(24px,5vw,36px);font-weight:900;margin:7px 0 0;text-shadow:0 3px 14px #280006}
+.dedication{font-size:clamp(14px,3.5vw,18px);color:#ffe4b8;margin-top:1px;text-shadow:0 2px 10px #280006}
+.actions{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin-top:20px}
+.action,.again{border:1px solid #ffffff42;border-radius:14px;padding:12px 17px;color:#fff8e9;background:#65000cbb;backdrop-filter:blur(10px);box-shadow:0 7px 20px #23000644;transition:.22s}
+.action:hover,.again:hover{transform:translateY(-3px);background:#a90019;box-shadow:0 12px 25px #23000666}
+.action.primary{background:linear-gradient(135deg,#ffe3a1,#d99b46);color:#59000b;border:0;font-weight:800}
+.action span{font-size:20px;margin-right:8px}.again{width:46px;height:46px;padding:0;font-size:25px;margin-top:12px}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.flake{position:absolute;top:-70px;object-fit:contain;opacity:var(--opacity);animation:fall var(--duration) linear var(--delay) infinite;filter:drop-shadow(0 1px 3px #fff)}
+[hidden]{display:none!important}
+@keyframes fall{to{transform:translate3d(var(--drift),110vh,0) rotate(360deg)}}
+@keyframes rise{from{opacity:0;transform:translateY(22px) scale(.98)}to{opacity:1;transform:none}}
+@keyframes portraitIn{from{opacity:0;transform:scale(.84) rotate(-2deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes wiggle{0%,90%,100%{transform:rotate(0)}94%{transform:rotate(-12deg)}97%{transform:rotate(10deg)}}
+@media(max-width:600px){
+ html{min-height:100%;background:#79000b}
+ /* Rotate the original landscape artwork into portrait orientation.
+    The image keeps its natural proportions; cover may crop edges but never stretches it. */
+ body{position:relative;isolation:isolate;background:#79000b}
+ body::before{content:"";position:fixed;z-index:-2;left:50%;top:50%;width:100svh;height:100vw;transform:translate(-50%,-50%) rotate(90deg);transform-origin:center;background-image:linear-gradient(180deg,rgba(55,0,5,.10),rgba(55,0,5,.30)),url("assets/پس زمینه.png");background-position:center;background-size:cover;background-repeat:no-repeat;pointer-events:none}
+ .ambient{z-index:-1}
+ main{min-height:100svh;min-height:100dvh;padding:28px 14px;align-items:center}
+ .intro{padding:28px 18px 24px;border-radius:25px}
+ .result-card{padding:16px 12px 20px;border-radius:24px}
+ .portrait-stage{width:min(88vw,420px)}
+ .again{width:46px;height:46px;padding:0;font-size:25px;margin-top:12px}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
