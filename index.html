@@ -16,7 +16,7 @@
 <main>
 <section class="intro" id="intro">
   <img class="mini-icon" src="assets/favicon.ico" alt="">
-  <h1>یلدای تو</h1>
+  <h1>عکس یلدایی تو</h1>
   <p class="sub">اسم قشنگت رو بنویس</p>
   <form id="searchForm" autocomplete="off">
     <div class="search-wrap"><input id="nameInput" type="text" placeholder="نام و نام خانوادگی..." aria-label="نام و نام خانوادگی" spellcheck="false"><button type="submit" aria-label="جست‌وجو"><img src="assets/favicon.ico" alt=""></button></div>
@@ -29,13 +29,14 @@
     <img class="frame" src="assets/قاب.png" alt="">
   </div>
   <div class="student-name" id="studentName"></div>
-  <div class="dedication">از طرف معلمتان سرکار خانم هاشمی</div>
+  <div class="dedication" id="dedication">از طرف معلمتان سرکار خانم هاشمی</div>
   <div class="result-controls">
     <button type="button" id="again" class="again" aria-label="جست‌وجوی دوباره">↻</button>
   </div>
 </section>
 </main>
 <audio id="music" src="Music.mp3" loop preload="none"></audio>
-<script>window.STUDENTS = [{"name":"الینا کریمی","file":"الینا کریمی.webp"},{"name":"ترانه شفیعی","file":"ترانه شفیعی.webp"},{"name":"ثنا باقری","file":"ثنا باقری.webp"},{"name":"دنیا باقری","file":"دنیا باقری.webp"},{"name":"رقیه کریمی","file":"رقیه کریمی.webp"},{"name":"ریحان رضایی","file":"ریحان رضایی.webp"},{"name":"زهرا باقری","file":"زهرا باقری.webp"},{"name":"زهرا صفری","file":"زهرا صفری.webp"},{"name":"زینب عبیات","file":"زینب عبیات.webp"},{"name":"شهرزاد باقری","file":"شهرزاد باقری.webp"},{"name":"عارفه باقری","file":"عارفه باقری.webp"},{"name":"فاطمه قندهاری","file":"فاطمه قندهاری.webp"},{"name":"محیا براتی","file":"محیا براتی.webp"},{"name":"مریم حمادی","file":"مریم حمادی.webp"},{"name":"معصومه کریمی عباس","file":"معصومه کریمی عباس.webp"},{"name":"معصومه کریمی‌علی","file":"معصومه کریمی‌علی.webp"},{"name":"مهلا باقری","file":"مهلا باقری.webp"},{"name":"مهلا رضایی","file":"مهلا رضایی.webp"},{"name":"نازگل معصومی","file":"نازگل معصومی.webp"},{"name":"نرجس قاسمی","file":"نرجس قاسمی.webp"},{"name":"نگار احمدی","file":"نگار احمدی.webp"},{"name":"نیلا رضایی","file":"نیلا رضایی.webp"},{"name":"هلما باقری","file":"هلما باقری.webp"},{"name":"هلنا باقری اصغر","file":"هلنا باقری اصغر.webp"},{"name":"هلنا باقری صفدر","file":"هلنا باقری صفدر.webp"},{"name":"کتایون باقری","file":"کتایون باقری.webp"},{"name":"کمند باقری","file":"کمند باقری.webp"},{"name":"کیارا افروخته","file":"کیارا افروخته.webp"},{"name":"یاسمن صفری","file":"یاسمن صفری.webp"},{"name":"یکتا قندادی","file":"یکتا قندادی.webp"}];</script>
+<script>window.STUDENTS = [{"name":"الینا کریمی","file":"الینا کریمی.webp"},{"name":"ترانه شفیعی","file":"ترانه شفیعی.webp"},{"name":"ثنا باقری","file":"ثنا باقری.webp"},{"name":"دنیا باقری","file":"دنیا باقری.webp"},{"name":"رقیه کریمی","file":"رقیه کریمی.webp"},{"name":"ریحان رضایی","file":"ریحان رضایی.webp"},{"name":"زهرا باقری","file":"زهرا باقری.webp"},{"name":"زهرا صفری","file":"زهرا صفری.webp"},{"name":"زینب عبیات","file":"زینب عبیات.webp"},{"name":"شهرزاد باقری","file":"شهرزاد باقری.webp"},{"name":"عارفه باقری","file":"عارفه باقری.webp"},{"name":"فاطمه قندهاری","file":"فاطمه قندهاری.webp"},{"name":"محیا براتی","file":"محیا براتی.webp"},{"name":"مریم حمادی","file":"مریم حمادی.webp"},{"name":"معصومه کریمی عباس","file":"معصومه کریمی عباس.webp"},{"name":"معصومه کریمی علی","file":"معصومه کریمی‌علی.webp"},{"name":"مهلا باقری","file":"مهلا باقری.webp"},{"name":"مهلا رضایی","file":"مهلا رضایی.webp"},{"name":"نازگل معصومی","file":"نازگل معصومی.webp"},{"name":"نرجس قاسمی","file":"نرجس قاسمی.webp"},{"name":"نگار احمدی","file":"نگار احمدی.webp"},{"name":"نیلا رضایی","file":"نیلا رضایی.webp"},{"name":"هلما باقری","file":"هلما باقری.webp"},{"name":"هلنا باقری اصغر","file":"هلنا باقری اصغر.webp"},{"name":"هلنا باقری صفدر","file":"هلنا باقری صفدر.webp"},{"name":"کتایون باقری","file":"کتایون باقری.webp"},{"name":"کمند باقری","file":"کمند باقری.webp"},{"name":"کیارا افروخته","file":"کیارا افروخته.webp"},{"name":"یاسمن صفری","file":"یاسمن صفری.webp"},{"name":"یکتا قندادی","file":"یکتا قندادی.webp"},{"name":"راضیه هاشمی","file":"راضیه هاشمی.webp","code":"Rh1091365"}];
+</script>
 <script src="app.js"></script>
 </body></html>

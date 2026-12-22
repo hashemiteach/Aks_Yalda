@@ -3,6 +3,7 @@
 const $ = id => document.getElementById(id);
 const input=$('nameInput'), hint=$('hint'), intro=$('intro'), result=$('result');
 const music=$('music');
+const STUDENTS=window.STUDENTS||[];
 let current=null, audioCtx=null, musicStarted=false;
 const norm=s=>(s||'').toString().normalize('NFKC').toLowerCase()
  .replace(/[يى]/g,'ی').replace(/ك/g,'ک').replace(/[أإآٱ]/g,'ا')
@@ -26,8 +27,13 @@ function similarity(a,b){
  return score;
 }
 function find(query){
- const q=norm(query);
- const ranked=STUDENTS.map(s=>({s,score:similarity(q,norm(s.name))})).sort((a,b)=>b.score-a.score);
+ const raw=(query||'').trim();
+ // The protected photo is available only with its exact access code.
+ const protectedStudent=STUDENTS.find(s=>s.code==='Rh1091365');
+ if(protectedStudent && raw==='Rh1091365')return {s:protectedStudent,score:1};
+ const q=norm(raw);
+ const ranked=STUDENTS.filter(s=>s!==protectedStudent)
+  .map(s=>({s,score:similarity(q,norm(s.name))})).sort((a,b)=>b.score-a.score);
  return ranked[0] && ranked[0].score>=.70 ? ranked[0] : null;
 }
 function reaction(freq=620,duration=.10){
@@ -56,6 +62,10 @@ function show(student){
  const photo=$('studentPhoto');
  photo.src='assets/'+student.file;photo.alt=student.name;
  $('studentName').textContent=student.name;
+ const dedication=$('dedication');
+ dedication.textContent=student.name==='راضیه هاشمی'
+  ? 'از طرف برادرزادتان محمد مهدی معتمدی'
+  : 'از طرف معلمتان سرکار خانم هاشمی';
  intro.hidden=true;result.hidden=false;hint.textContent='';
  window.scrollTo({top:0,behavior:'smooth'});
 }
